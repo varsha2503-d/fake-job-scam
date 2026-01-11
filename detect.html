@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Fake Job Scam Detection</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>Fake Job Scam Detection System</h1>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="detect.html">Detect</a>
+    <a href="scams.html">Scams</a>
+    <a href="identify.html">Identify</a>
+    <a href="prevention.html">Prevention</a>
+    <a href="report.html">Report</a>
+    <a href="about.html">About</a>
+  </nav>
+</header>
+
+<section>
+  <div class="card">
+    <h2>Check Job Offer</h2>
+
+    <label>Company Email:</label><br>
+    <input type="text" id="email"><br><br>
+
+    <label>Offered Salary (per month):</label><br>
+    <input type="number" id="salary"><br><br>
+
+    <label>Experience Level:</label><br>
+    <select id="experience">
+      <option value="fresher">Fresher</option>
+      <option value="experienced">Experienced</option>
+    </select><br><br>
+
+    <label>Interview Mode:</label><br>
+    <select id="interview">
+      <option value="official">Official (Office / Zoom)</option>
+      <option value="chat">WhatsApp / Telegram</option>
+    </select><br><br>
+
+    <label>Registration Fee Asked?</label><br>
+    <select id="fee">
+      <option value="no">No</option>
+      <option value="yes">Yes</option>
+    </select><br><br>
+
+    <label>Paste Job Message / Offer Content:</label><br>
+    <textarea id="message" rows="5" placeholder="Paste the job message here..."></textarea><br><br>
+
+    <button onclick="detectScam()">Detect</button>
+
+    <h3 id="result"></h3>
+  </div>
+</section>
+
+<footer>
+  Rule-based detection system
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
